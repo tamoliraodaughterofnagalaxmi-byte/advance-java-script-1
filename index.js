@@ -1,12 +1,12 @@
 const axios = require('axios');
 const readlineSync = require('readline-sync');
 
-// Step 1: Prompt the user for a GitHub username
+
 const username = readlineSync.question('Enter a GitHub username: ');
 
-// Step 2: Create a function hitAPI(username)
+
 function hitAPI(username) {
-    // Calls the GitHub API and returns the resulting promise
+    
     return axios.get(`https://api.github.com/users/${username}`);
 }
 
